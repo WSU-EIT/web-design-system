@@ -1,4 +1,5 @@
-import { ariaUpdate } from "../../../_assets/js/ariaUpdate"; 
+import { ariaUpdate } from "../../../_assets/js/ariaUpdate";
+import { keyDownEvent } from "../../../_assets/js/partials/events";
 
 class WsuNavigationSiteVertical {
 

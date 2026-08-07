@@ -1,4 +1,5 @@
 import hasReducedMotion from '../../../_assets/js/partials/hasReducedMotion';
+import { keyDownEvent } from '../../../_assets/js/partials/events';
 
 class WsuBackgroundSlider {
 

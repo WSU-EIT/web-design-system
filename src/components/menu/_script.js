@@ -1,5 +1,6 @@
 import updateAriaElement from "../../../_assets/js/updateAriaElement";
 import { elementGetSiblings } from "../../../_assets/js/partials/element";
+import { keyDownEvent } from "../../../_assets/js/partials/events";
 
 class WsuMenu {
 
